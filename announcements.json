@@ -309,6 +309,19 @@
         "zh": "感谢您一直使用 aircal！\n根据大家的反馈，我们已完成以下改进 💁\n\n- 全天日程的颜色现在更容易区分，也可以调整颜色深浅\n- 新增了显示日历分隔线的设置\n- 现在可以查看日程创建和修改的日期与时间\n- 现在可以自定义日程颜色\n- 新增了年度订阅\n\n此外，我们计划在今后支持以下功能。\n\n- 已在 Google 中登记的生日显示设置\n- 日历中无颜色的日程条\n\n感谢您一直以来提出的需求和建议 ☺️",
         "zh-Hant": "感謝您一直使用 aircal！\n我們根據大家的意見，已完成以下改善 💁\n\n- 全天行程的顏色現在更容易辨識，也可以調整顏色深淺\n- 新增顯示日曆分隔線的設定\n- 現在可以查看行程建立與修改的日期和時間\n- 現在可以自訂行程顏色\n- 新增年度訂閱\n\n此外，我們也預計在未來支援以下功能。\n\n- Google 中已登記的生日顯示設定\n- 日曆中無色的行程條\n\n感謝您一直以來提供需求與意見 ☺️"
       }
+    },
+    {
+      "id": "2026-12-03-issue-1612",
+      "publishedAt": "2026-12-03",
+      "isTest": true,
+      "title": {
+        "ja": "お客様の声を元に改善しました　複数",
+        "en": "Improvements based on your feedback"
+      },
+      "body": {
+        "ja": " お客様の声から対応したもの\n  - Googleカレンダーの誕生日を表示できるようにしました（3.13.0）\n  - 共有相手の予定登録・予定変更の通知を、それぞれオフにできるようにしました（3.16.0）\n  - 予定リストを左右にスワイプすると、前後の日へ移れるようにしました（3.16.0）\n  - 終日予定の「濃くする」を「予定の色」画面へ移しました（3.16.0）\n\n  その他の改善\n  - クリスマステーマを追加しました。カレンダー上部のスイッチでオンにします（3.15.0）\n  - クリスマステーマの夜空のどこかに、サンタさんが隠れています🎅 見つけると、サンタさんから何か届くかも…？🎁（3.15.1）",
+        "en": "Improvements based on your feedback\n- You can now see birthdays from Google Calendar. (3.13.0)\n- You can now turn off notifications for new events and event changes from people you share a calendar with, separately. (3.16.0)\n- Swipe left or right in the event list to go to the previous or next day. (3.16.0)\n- We moved “Use darker color” for all-day events to the “Event Colors” screen. (3.16.0)\n\nOther improvements\n- We added a Christmas theme. Turn it on with the switch at the top of the calendar. (3.15.0)\n- Santa is hiding somewhere in the night sky in the Christmas theme. 🎅 If you find him, he might have something for you. 🎁 (3.15.1)"
+      }
     }
   ]
 }
