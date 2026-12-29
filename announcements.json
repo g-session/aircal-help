@@ -2,6 +2,18 @@
   "schemaVersion": 1,
   "announcements": [
     {
+      "id": "2026-12-29-event-color-guide",
+      "publishedAt": "2026-12-29",
+      "title": {
+        "ja": "予定の色を増やす方法",
+        "en": "How to add event colors"
+      },
+      "body": {
+        "ja": "「設定」→「予定の色」でカレンダーを選び、最下部の「ラベルを追加」から名前と色を登録できます。\n\n編集は、一覧のラベルをタップしてください。\n\n好きな色を作る場合は「色設定」の「＋」をご利用ください（Pro機能）。",
+        "en": "Go to Settings → Event Colors, choose a calendar, then tap Add label at the bottom to register a name and color.\n\nTo edit a label, tap it in the list.\n\nTo create a custom color, tap + under Color settings (Pro feature)."
+      }
+    },
+    {
       "id": "2026-06-25-review-ios",
       "publishedAt": "2026-06-25",
       "platform": "ios",
